@@ -35,7 +35,7 @@ The system operates in 7 layers:
 2. **API Layer** - FastAPI with auto-instrumented endpoints
 3. **Agent Negotiation Layer** - LangGraph orchestration with AI router
 4. **LLM Service Layer** - Hybrid Groq/Gemini setup
-5. **Integration Layer** - RCI API gateway with database integration
+5. **Integration Layer** - API gateway with database integration
 6. **Data Layer** - PostgreSQL, OpenSearch, Redis, MinIO
 7. **Observability Layer** - OpenTelemetry + Jaeger distributed tracing
 
@@ -73,7 +73,6 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for detailed documentation.
 ### 1. Clone and Setup
 
 ```bash
-cd "c:\ALOK_LEARNING\RCI Agent Negotiation"
 poetry install
 ```
 
@@ -126,7 +125,7 @@ Frontend will be available at http://localhost:5173
 ## Project Structure
 
 ```
-rci-agent-negotiation/
+agentic-vacation-negotiator/
 ├── src/
 │   ├── agents/              # Agent implementations
 │   │   ├── base.py
