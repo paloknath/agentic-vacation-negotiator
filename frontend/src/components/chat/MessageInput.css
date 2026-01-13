@@ -1,0 +1,58 @@
+.message-input-form {
+    width: 100%;
+}
+
+.message-input-container {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-end;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-xl);
+    background: var(--color-glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--color-glass-border);
+    transition: border-color var(--transition-base);
+}
+
+.message-input-container:focus-within {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(160, 100, 255, 0.1);
+}
+
+.message-input-textarea {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--color-text-primary);
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+    resize: none;
+    max-height: 150px;
+    overflow-y: auto;
+    padding: var(--spacing-sm);
+}
+
+.message-input-textarea::placeholder {
+    color: var(--color-text-tertiary);
+}
+
+.message-input-textarea:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.message-input-hint {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-tertiary);
+    margin-top: var(--spacing-sm);
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .message-input-hint {
+        display: none;
+    }
+}

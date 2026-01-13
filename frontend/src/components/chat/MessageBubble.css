@@ -1,0 +1,109 @@
+.message-bubble {
+    margin: var(--spacing-md) 0;
+    animation: slideInUp 0.3s ease-out;
+}
+
+.message-content {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-end;
+}
+
+.message-avatar {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color-glass);
+    border: 1px solid var(--color-glass-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.message-body {
+    max-width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.message-text {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.message-timestamp {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-tertiary);
+    padding: 0 var(--spacing-sm);
+}
+
+/* User Messages */
+.message-user .message-content {
+    flex-direction: row-reverse;
+}
+
+.message-user .message-body {
+    align-items: flex-end;
+}
+
+.message-user .message-text {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    color: white;
+    border-bottom-right-radius: var(--radius-sm);
+}
+
+/* Agent Messages */
+.message-agent .message-text {
+    background: var(--color-glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--color-glass-border);
+    color: var(--color-text-primary);
+    border-bottom-left-radius: var(--radius-sm);
+}
+
+/* System Messages */
+.message-system {
+    text-align: center;
+}
+
+.message-system .message-content {
+    justify-content: center;
+}
+
+.message-system .message-text {
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-full);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .message-body {
+        max-width: 85%;
+    }
+
+    .message-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
